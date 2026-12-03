@@ -8,7 +8,7 @@ The old address https://microhan1.github.io/spread-split/ redirects to the new o
 
 When you scan a book lying open, each sheet holds two pages. This tool cuts every such page into a left page and a right page and saves a new PDF you can read one page at a time on an e-reader. Everything happens in the browser; the file never leaves your computer.
 
-![Original spread and the split result](docs/images/before_after.png)
+![Original spread and the split result](assets/images/before_after.png)
 
 ## Features
 
@@ -21,7 +21,7 @@ When you scan a book lying open, each sheet holds two pages. This tool cuts ever
 - A tall cover page is left whole. Each page can be set to split, whole or skip.
 - Interface and user guide in **Korean · English · Chinese (Simplified) · Japanese**. It opens in Korean by default; pick a language at the top right and the choice is remembered. Add `?lang=en` (or `?lang=ja`, `?lang=zh-CN`) to the address to open that language directly. The browser language setting is not used.
 
-<img src="docs/images/screenshot.png" alt="The Spread Split page" width="720">
+<img src="assets/images/screenshot.png" alt="The Spread Split page" width="720">
 
 ## How to use
 

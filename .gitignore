@@ -10,3 +10,6 @@ _test/
 !.claude/agents/
 Thumbs.db
 desktop.ini
+
+# docs 폴더는 통째로 git 에 올리지 않는다 (2026-12-03 사장님)
+docs/

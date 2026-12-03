@@ -11,7 +11,7 @@ Split two-page scanned PDF spreads into single pages — right in your browser, 
 
 책을 펼쳐서 스캔하면 한 장에 두 쪽이 들어갑니다. 이 도구는 그런 PDF를 쪽마다 왼쪽·오른쪽으로 잘라 한 쪽씩 넘겨 볼 수 있는 새 PDF로 만듭니다.
 
-![원본과 나눈 결과 비교](docs/images/before_after.png)
+![원본과 나눈 결과 비교](assets/images/before_after.png)
 
 ## 특징
 
@@ -24,7 +24,7 @@ Split two-page scanned PDF spreads into single pages — right in your browser, 
 - 세로로 긴 표지는 자동으로 나누지 않고 그대로 두며, 쪽마다 나누기 / 통째로 / 빼기를 고를 수 있습니다.
 - **한국어 · English · 中文 · 日本語** 화면과 사용 설명을 지원합니다. 처음에는 한국어로 열리고, 오른쪽 위에서 바꾸면 그 언어를 기억합니다. 주소 뒤에 `?lang=en` · `?lang=ja` · `?lang=zh-CN` 을 붙이면 그 언어로 바로 열립니다(브라우저 언어는 보지 않습니다).
 
-<img src="docs/images/screenshot.png" alt="펼침면 나누기 화면" width="720">
+<img src="assets/images/screenshot.png" alt="펼침면 나누기 화면" width="720">
 
 ## 사용법
 
